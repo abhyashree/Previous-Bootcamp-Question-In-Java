@@ -27,5 +27,7 @@ public class NthTermFibonacciSeries {
         }
 
         sc.close();
+    
     }
-}
+    
+    }

@@ -10,20 +10,20 @@ public class BinarySearch {
         System.out.print("Enter element to search: ");
         int key = sc.nextInt();
 
-        int low = 0;
-        int high = arr.length - 1;
+        int left = 0;
+        int right = arr.length - 1;
         int found = -1;
 
-        while (low <= high) {
-            int mid = (low + high) / 2;
+        while (left <= right) {
+            int mid = (left + right) / 2;
 
             if (arr[mid] == key) {
                 found = mid;
                 break;
             } else if (key < arr[mid]) {
-                high = mid - 1;
+                right = mid - 1;
             } else {
-                low = mid + 1;
+                left= mid + 1;
             }
         }
 
